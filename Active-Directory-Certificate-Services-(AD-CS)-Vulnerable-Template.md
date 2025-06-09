@@ -1,5 +1,8 @@
 <details><summary>Setting up AD CS</summary>
-1.  In Server Manager > click Manage > Add roles or features > Active Directory Certificate and Services > tick AT LEAST Certificate Authority > proceed with installation  
+
+1) Setup a Windows Server  
+
+2) Launch Server Manager > click Manage > Add roles or features > Active Directory Certificate and Services > tick AT LEAST Certificate Authority > proceed with installation  
 
 </details>
 
