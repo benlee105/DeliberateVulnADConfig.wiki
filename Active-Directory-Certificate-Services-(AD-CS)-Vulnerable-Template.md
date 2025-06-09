@@ -85,10 +85,9 @@ Right click Certificate Template > mouse over New > click Certificate Template t
 </details>
 
 <details><summary>Detecting AD CS Attacks</summary>
-
-
-**References:**  
   
+**References:**  
+
 https://assets.crowdstrike.com/is/content/crowdstrikeinc/investigating-active-directory-certificate-abusepdf
   
 </details>
