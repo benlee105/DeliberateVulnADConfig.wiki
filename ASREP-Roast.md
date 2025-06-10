@@ -1,5 +1,6 @@
 <details><summary>Setting up account for ASREP Roast</summary>
-  
+
+
 1) Create a User account in Active Directory, with a weak password like P@ssw0rd  
 2) Launch Active Directory Users and Computers  
 3) Click View > Advanced Features  
@@ -9,6 +10,7 @@
 </details>
 
 <details><summary>Attacking accounts via ASREP Roast</summary>
+
 
 1. Roast all ASREP roastable accounts using Rubeus
 
@@ -23,8 +25,9 @@
     
 `Ctrl + X > Y > Enter`  
   
-`john --format=krb5asrep --wordlist=<your Wordlist> asrep`
-  
+`john --format=krb5asrep --wordlist=<your wordlist> asrep`
+
+`sample wordlists are generally in /usr/share/wordlists`  
   
 3. Copy password from john output, and utilize Rubeus to ask for a TGT, then pass the ticket.
 
@@ -32,14 +35,15 @@
   
   
 4. Check that ticket is successfully imported  
+
   
 `klist`
   
-![image](uploads/91410c94998ebfb48240dab08b81d5db/image.png)
   
 </details>
 
 <details><summary>Detecting ASREP Roasting</summary>
+
 
 ASREPRoasting with will generate a 4768 event with RC4 encryption and a preauth type of 0.
 
