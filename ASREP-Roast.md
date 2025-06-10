@@ -45,6 +45,6 @@
 <details><summary>Detecting ASREP Roasting</summary>
 
 
-ASREPRoasting with will generate a 4768 event with RC4 encryption and a preauth type of 0.
+1. ASREPRoasting with will generate a 4768 event with RC4 encryption and a preauth type of 0.
 
 </details>
