@@ -4,7 +4,7 @@
   
 2. Double click the new computer object > Security tab > Assign Everyone Full control  
   
-3. Member of tab > assign Domain Admin to the computer object  
+3. Click "Member of" tab > assign Domain Admin to the computer object  
 
 </details>
   
