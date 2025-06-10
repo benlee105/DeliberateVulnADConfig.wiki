@@ -25,8 +25,7 @@
 4. Cleanup with command below:  
   
 `whisker.exe clear /target:SHADOWCREDSVICT$`  
-  
-![image](uploads/a4f5d5aeea102e7bfcc5fc6494b29987/image.png)
+
 
 </details>
 
